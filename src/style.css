@@ -1,0 +1,370 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+}
+
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+section{
+    padding: 2rem 9%;
+}
+
+/*primer header*/
+
+h1 {
+    text-align: center;
+    background-color: #3c50be;
+    color: white;
+    font-family: Arial;
+    font-size: 14px;
+    padding: 15px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo img{
+    height: 50px;
+    margin-top: 10px;
+    margin-left: 60px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+/*fin primer header*/
+
+/*segundo header que actua como menu*/
+h2{
+    left: 0; right: 0;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial;
+    font-size: 17px;
+    text-align: right;
+    margin-right: 60px;
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+h2 .navbar a{
+    font-size: 1rem;
+    padding: 1 1.2rem;
+
+}
+
+nav a{
+    font-weight: 500;
+    padding-right: 24px;
+}
+
+.nav-container{
+display: flex;
+justify-content: space-between;
+align-items: center;
+max-width: 1200px;
+
+}
+
+nav a:hover{
+    color: #3c50be;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+.btn-1{
+    display: inline-block;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    margin-right: 1rem;
+    border-radius: 5rem;
+    background: #3c50be;
+    color: white;
+    padding: .6rem 1.3rem;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: Arial;
+
+}
+
+.btn-1:hover{
+    color: #9aa2fd;
+}
+
+.btn-1:hover{
+    background:#DCDCDC;
+}
+
+.menu-toggle {
+    background: white;
+    color: #3c50be; 
+}
+
+/*fin segundo header*/
+
+/*espacio pagina general*/
+
+.paginageneral{
+    display: flex;
+    align-items: center;
+    min-height: 60vh;
+    background: url(inicio1.jpg) no-repeat center center;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+}
+
+
+.paginageneral .content {
+    max-width: 50rem;
+}
+
+.paginageneral .content h3{
+    font-size: 60px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.paginageneral .content span{
+    font-size: 18px;
+    color: white;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+/*fin foto principal*/
+
+/*inicio apartado de opciones*/
+h4{
+    text-align: center;
+    font-family: Arial;
+    color: #3c50be;
+    font-size: 29px;
+    margin-top: 60px;
+    margin-bottom: 50px;
+}
+
+.contenedor{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.contenedor a {
+    display: block;
+}
+
+.contenedor img {
+    max-width: 100%;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.contenedor img:hover {
+    transform: scale(1.05);
+}
+
+.imagn-1{
+    width: 250px;
+    height: 150px;
+    margin-bottom: 60px;
+}
+
+.imagn-2{
+    width: 250px;
+    height: 150px;
+    margin-bottom: 60px;
+    margin-right: 60px;
+    margin-left: 60px;
+}
+
+.imagn-3{
+    width: 250px;
+    height: 150px;
+    margin-bottom: 60px;
+}
+/*fin botones de ayuda*/
+
+/*video informativo*/
+
+.titulo-video {
+    text-align: center;
+    color: #3c50be;
+    font-family: Arial;
+    font-size: 2rem;
+    margin-bottom: 24px;
+}
+
+.video-info {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 32px;
+    margin-bottom: 40px;
+}
+
+.video-info video {
+    margin-top: 40px;
+    max-width: 400px; 
+    width: 100%;
+    border-radius: 8px;
+}
+
+.video-texto {
+    margin-top: 40px;
+    max-width: 300px;
+    font-family: Arial;
+    font-size: 1rem;
+    color: #222;
+    line-height: 1.5;
+    margin-bottom: 200px;
+}
+
+/*fin video informativo*/
+
+/*logo fb*/
+.redes-sociales{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.redes-sociales img{
+    width: 40px;
+    height: 40px;
+    margin-bottom: 30px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+
+/*pie de pag*/
+
+footer{
+    text-align: center;
+    background-color: #3c50be;
+    color: white;
+    font-family: Arial;
+    font-size: 14px;
+    padding: 15px;
+}
+
+/*media querys*/
+
+@media (max-width: 600px) {
+    h2 {
+        flex-direction: row;
+        align-items: center;
+        padding: 10px;
+        position: relative;
+        width: 100vw;      
+        left: 0;
+        right: 0;
+        margin: 0;   
+    }
+    .navbar {
+        display: none;
+        flex-direction: column;
+        width: 100vw; 
+        background: white;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        z-index: 999;
+        align-items: center;
+        border-top: 4px solid #3c50be;
+    }
+    .navbar.active {
+        display: flex;
+    }
+    .navbar a {
+        padding: 15px;
+        font-size: 16px;
+        width: 100%;
+        border-bottom: 1px solid #eee;
+        text-align: center;
+    }
+    .navbar a.btn-1 {
+        padding: .6rem 0.7rem;
+        width: 150px; 
+    }
+    .menu-toggle {
+        display: block;
+        margin-right: 60px;
+    }
+    .paginageneral {
+        min-height: 40vh;
+    }
+    .paginageneral .content h3 {
+        font-size: 32px;
+    }
+    .paginageneral .content span {
+        font-size: 14px;
+    }
+        .contenedor {
+        flex-direction: column;
+        align-items: center;
+    }
+    .contenedor img {
+        width: 80vw;
+        max-width: 350px;
+    }
+     .imagn-1,
+    .imagn-2,
+    .imagn-3 {
+        width: 90vw !important;   
+        max-width: 200px !important;
+        height: auto !important;
+        margin-right: 0 !important;
+        margin-bottom: 16px;
+    }
+        .imagn-2 {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    .imagn-3 {
+        margin-bottom: 60px;
+    }
+
+    .video-info {
+        margin-top: 30px;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+    .video-texto {
+        margin-top: 30px;
+        max-width: 90vw;
+        text-align: center;
+    }
+
+    .video-info video {
+        max-width: 350px;
+    }
+}
