@@ -34,6 +34,21 @@ function Home() {
           un hogar lleno de cariño.
         </div>
       </div>
+
+      {/* Redes sociales */}
+      <div className="redes-sociales">
+        <a
+          href="https://www.facebook.com/tu-pagina"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="/imgs-rsc/fblogo.png"
+            alt="Facebook"
+            className="icono-redes"
+          />
+        </a>
+      </div>
     </>
   );
 }

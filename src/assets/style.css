@@ -270,6 +270,7 @@ h4{
 }
 
 
+
 /*pie de pag*/
 
 footer{
@@ -384,24 +385,128 @@ footer{
 de la pagina*/
 
 html, body {
-  height: 100%;
-  margin: 0;
-  padding: 0;
+    height: 100%;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 main, #root {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
 }
 
 footer {
-  margin-top: auto;
+    margin-top: auto;
 }
 
+
+
+/*seccion conocenos*/
+
+.hero-franja {
+    background-color: #3c50be;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-family: Arial, sans-serif;
+    font-size: 90px; 
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+/* Responsividad para .hero-franja */
+@media (max-width: 900px) {
+    .hero-franja {
+        font-size: 54px;
+        padding: 18px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-franja {
+        font-size: 32px;
+        padding: 12px 0;
+    }
+}
+
+/* Asegurar que encabezados dentro de .hero-franja hereden el tamaño deseado
+     (la regla global h1 {} definida arriba fija font-size: 14px para h1) */
+.hero-franja h1, .hero-franja h2, .hero-franja p {
+    margin: 0;
+    color: inherit;
+    font-family: inherit;
+    /* Forzar tamaño en los elementos internos más usados */
+    font-size: 20px;
+    line-height: 1.05;
+    font-weight: 800;
+}
+
+@media (max-width: 900px) {
+    .hero-franja h1, .hero-franja h2, .hero-franja p {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-franja h1, .hero-franja h2, .hero-franja p {
+        font-size: 20px;
+    }
+}
+
+.intro {
+    margin-top: 10px;
+    font-size: 15px;
+    text-align: center;
+    color: #000;
+    font-family: Arial, sans-serif;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 48px;
+    padding: 40px 9%;
+    align-items: start;
+}
+
+.team-card {
+    text-align: center;
+}
+
+.avatar-wrap {
+    width: 220px;
+    height: 220px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.team-name {
+    color: #3c50be;
+    font-weight: 700;
+    margin: 6px 0;
+}
+
+.team-role {
+    color: #222;
+    margin: 0;
+}
+
+main {
+    padding-bottom: 700px;
+}
