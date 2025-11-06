@@ -1,3 +1,7 @@
+import React from "react";
+import { Link } from "react-router-dom";
+
+
 function Home() {
   return (
     <>
@@ -10,16 +14,19 @@ function Home() {
 
       <h4>Ayúdanos</h4>
       <div className="contenedor">
-        <a href="#adoptar">
-          <img className="imagn-1" src="/imgs-rsc/adoptando.png" alt="Adoptar" />
-        </a>
-        <a href="#donar">
-          <img className="imagn-2" src="/imgs-rsc/donando.png" alt="Donar" />
-        </a>
-        <a href="#voluntariado">
+        <Link to="/adopta">
+          <img className="imagn-1" src="/imgs-rsc/adoptando.png" alt="Adopta" />
+        </Link>
+
+        <Link to="/donaciones">
+          <img className="imagn-2" src="/imgs-rsc/donando.png" alt="Donaciones" />
+        </Link>
+
+        <Link to="/voluntariado">
           <img className="imagn-3" src="/imgs-rsc/voluntariado.png" alt="Voluntariado" />
-        </a>
+        </Link>
       </div>
+
 
       <h5 className="titulo-video">Video informativo</h5>
       <div className="video-info">
