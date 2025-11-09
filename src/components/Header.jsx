@@ -39,8 +39,14 @@ function Header() {
           <Link to="/adopta" onClick={cerrarMenu}>
             Adopta
           </Link>
+          <Link to="/voluntariado" onClick={cerrarMenu}>
+            Voluntariado
+          </Link>
           <Link to="/servicios" onClick={cerrarMenu}>
             Servicios
+          </Link>
+          <Link to="/eventos" onClick={cerrarMenu}>
+            Eventos
           </Link>
           <Link className="btn-1" to="/donaciones" onClick={cerrarMenu}>
             Donaciones

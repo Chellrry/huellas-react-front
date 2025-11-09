@@ -521,8 +521,47 @@ footer {
 }
 
 main {
-    padding-bottom: 300px; /* reducido para acortar el alto de la página */
+    padding-bottom: 400px; 
 }
+
+
+/* responsive */
+
+/* Tablets y pantallas medianas → 2 columnas */
+@media (max-width: 1024px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 30px 8%;
+  }
+}
+
+/* Celulares → 2 columnas */
+@media (max-width: 600px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px 5%;
+  }
+
+  .avatar-wrap {
+    width: 150px;
+    height: 150px;
+  }
+
+  .team-name {
+    font-size: 0.95rem;
+  }
+
+  .team-role {
+    font-size: 0.85rem;
+  }
+
+  .hero-franja {
+    font-size: 32px;
+  }
+}
+
 
 /*fin seccion conocenos*/
 
@@ -888,3 +927,273 @@ footer {
 }
 
 /*fin pag servicios*/
+
+
+/*pag adopta*/
+
+.adopta-page {
+  flex: 1;
+  text-align: center;
+  background-color: #fff;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Encabezado */
+.hero-franja {
+  background-color: #3c50be;
+  color: white;
+  padding: 30px 0;
+  font-size: 2.2rem;
+  font-weight: 800;
+}
+
+/* Subtítulo */
+.intro-adopta {
+  margin: 20px 0 15px 0;
+  font-size: 17px;
+}
+
+/* Grid de animales */
+.grid-animales {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 30px 10%;
+    column-gap: 5px;
+    justify-items: center;
+}
+
+/* Tarjetas */
+.card-animal {
+    background-color: #3c50be;
+    color: #fff;
+    border-radius: 4px;
+    padding-bottom: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    width: 230px;
+    transition: transform 0.3s ease;
+}
+
+.card-animal:hover {
+    transform: translateY(-20px);
+}
+
+.foto-animal {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border: 10px solid #3c50be;
+}
+
+.card-animal h3 {
+    margin: 10px 0 0 0;
+    font-weight: 700;
+}
+
+.card-animal p {
+    font-size: 0.9rem;
+    margin: 6px 0;
+}
+
+/* CTA inferior */
+.cta-adopcion {
+  margin: 60px 0 80px 0;
+}
+
+.cta-adopcion p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.btn-adoptar {
+  background-color: #3c50be;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-adoptar:hover {
+  background-color: #b5bada;
+}
+
+/* responsive */
+
+@media (max-width: 1024px) {
+  .grid-animales {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+  }
+}
+
+@media (max-width: 600px) {
+  .grid-animales {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 0 10px;
+  }
+
+  .card-animal {
+    width: 100%;
+    transform: scale(0.95);
+  }
+
+  .cta-adopcion {
+    margin: 40px 0;
+  }
+}
+
+/*fin pag adopta*/
+
+/*pag eventos*/
+
+.eventos-page {
+  text-align: center;
+  background-color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* Encabezado */
+.hero-franja {
+  background-color: #3c50be;
+  color: white;
+  padding: 25px 0;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+/* Descripción */
+.intro-eventos {
+  margin: 20px 0;
+  font-size: 17px;
+}
+
+/* Contenedor principal de eventos */
+.lista-eventos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding: 40px 10%;
+}
+
+/* Tarjeta de evento */
+.evento-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  border-top: 3px solid #3c50be;
+  border-bottom: 3px solid #3c50be;
+  padding: 25px 0;
+  width: 100%;
+  max-width: 900px;
+  text-align: left;
+}
+
+/* Columna izquierda (fecha) */
+.evento-fecha {
+  min-width: 120px;
+  text-align: center;
+  color: #3c50be;
+}
+
+.evento-fecha .mes {
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.evento-fecha h2 {
+  font-size: 2.5rem;
+  margin: 5px 0;
+}
+
+.evento-fecha .dia {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Columna derecha (info) */
+.evento-info {
+  flex: 1;
+}
+
+.evento-info .titulo {
+  color: #3c50be;
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.evento-info .ubicacion {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.evento-info .descripcion {
+  margin-bottom: 10px;
+}
+
+.evento-info .horario {
+  color: #3c50be;
+  font-weight: 500;
+}
+
+@media (max-width: 700px) {
+  .evento-card {
+    display: flex;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center;
+    border-top: 2px solid #3c50be;
+    border-bottom: 2px solid #3c50be;
+    padding: 25px 15px;
+    gap: 10px;
+  }
+
+  /* 🔹 Contenedor de la fecha */
+  .evento-fecha {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    color: #3c50be;
+    margin-bottom: 10px;
+  }
+
+  .evento-fecha h3,
+  .evento-fecha h2 {
+    text-align: center;
+    margin: 0;
+  }
+
+  .evento-fecha h2 {
+    font-size: 2.6rem;
+    font-weight: bold;
+  }
+
+  .evento-info {
+    text-align: center;
+    width: 100%;
+    max-width: 95%;
+  }
+
+  .evento-info .titulo {
+    font-size: 1.2rem;
+    color: #3c50be;
+    margin-top: 8px;
+  }
+
+  .evento-info .descripcion {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+}

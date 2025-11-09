@@ -7,6 +7,7 @@ import Donaciones from "./pages/Donaciones";
 import Voluntariado from "./pages/Voluntariado";
 import Servicios from "./pages/Servicios";
 import Adopta from "./pages/Adopta";
+import Eventos from "./pages/Eventos";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
         <Route path="/voluntariado" element={<Voluntariado />} />
         <Route path="/adopta" element={<Adopta />} />
         <Route path="/servicios" element={<Servicios />} />
+        <Route path="/eventos" element={<Eventos />} />
       </Routes>
       <Footer />
     </>

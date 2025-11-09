@@ -1,74 +1,59 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import "../assets/style.css";
 
 function Servicios() {
+  const [animales, setAnimales] = useState([]);
+
+  useEffect(() => {
+    fetch("http://localhost:8086/api/microchipados") 
+      .then((res) => res.json())
+      .then((data) => setAnimales(data))
+      .catch((err) => console.error("Error al cargar los animales:", err));
+  }, []);
+
   return (
     <main className="servicios-page">
-      {/* Encabezado */}
+      {/* Header */}
       <section className="hero-franja">
         <h1>Microchipado</h1>
       </section>
 
-      {/* Descripción corta */}
+      {/* Descripción */}
       <section className="intro-servicios">
         <p>Nuestros peluditos con microchip.</p>
       </section>
 
-      {/* Galería de mascotas */}
+      {/* Galería de animales */}
       <section className="grid-microchip">
-        <article className="card-microchip">
-          <img src="/imgs-rsc/tony.png" alt="Tony" className="foto-pet" />
-          <h3>Tony</h3>
-          <p>Macho, 3 años, grande.</p>
-        </article>
-
-        <article className="card-microchip">
-          <img src="/imgs-rsc/myke.png" alt="Myke" className="foto-pet" />
-          <h3>Myke</h3>
-          <p>Macho, 1 año, pequeño.</p>
-        </article>
-
-        <article className="card-microchip">
-          <img src="/imgs-rsc/bruno.png" alt="Brunno" className="foto-pet" />
-          <h3>Brunno</h3>
-          <p>Macho, 4 años, grande.</p>
-        </article>
-
-        <article className="card-microchip">
-          <img src="/imgs-rsc/nara.png" alt="Nara" className="foto-pet" />
-          <h3>Nara</h3>
-          <p>Hembra, 1 año, pequeña.</p>
-        </article>
-
-        <article className="card-microchip">
-          <img src="/imgs-rsc/kiki.png" alt="Kiki" className="foto-pet" />
-          <h3>Kiki</h3>
-          <p>Hembra, 2 años, pequeña.</p>
-        </article>
-
-        <article className="card-microchip">
-          <img src="/imgs-rsc/lila.png" alt="Lila" className="foto-pet" />
-          <h3>Lila</h3>
-          <p>Hembra, 3 años, mediana.</p>
-        </article>
+        {animales.length > 0 ? (
+          animales.map((a) => (
+            <article key={a.id} className="card-microchip">
+              <img src={a.fotoUrl} alt={a.nombre} className="foto-pet" />
+              <h3>{a.nombre}</h3>
+              <p>
+                {a.genero}, {a.edad}, {a.tamanio.toLowerCase()}.
+              </p>
+            </article>
+          ))
+        ) : (
+          <p>Cargando animales...</p>
+        )}
       </section>
 
-      {/* Texto explicativo y botón */}
+      {/* Texto inferior */}
       <section className="microchip-info">
         <div className="microchip-text">
           <p>
-            El microchip en animales domésticos es un pequeño dispositivo electrónico,
-            del tamaño de un grano de arroz, que se implanta bajo la piel del animal.
-            Contiene un código único de 15 dígitos que identifica al animal y, al ser
-            escaneado, permite recuperar los datos de su propietario. Este sistema de
-            identificación es utilizado para facilitar la recuperación de mascotas
-            extraviadas o perdidas.
+            El microchip en animales domésticos es un pequeño dispositivo
+            electrónico, del tamaño de un grano de arroz, que se implanta bajo la
+            piel del animal. Contiene un código único de 15 dígitos que identifica al
+            animal y permite recuperar los datos de su propietario.
           </p>
         </div>
 
         <div className="microchip-extra">
           <p>Recibe información veterinaria sobre nuestro servicio.</p>
-          <button className="btn-mas-info">Más información.</button>
+          <button className="btn-mas-info">Más información</button>
         </div>
       </section>
     </main>
